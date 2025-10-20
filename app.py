@@ -1686,8 +1686,7 @@ df['CholesterolRange'] = pd.cut(
             
             st.info("""
             📊 **Observations:**
-            - La catégorie de cholestérol semble avoir un impact sur la prévalence de maladie cardiaque
-            - Ces catégories seront utiles pour le modèle Naive Bayes
+            - Les catégories de cholestérol ont été créées pour le modèle Naive Bayes
             """)
         
         elif sub_section == "C.3 - Naive Bayes: Entraînement":
@@ -1830,8 +1829,6 @@ df['CholesterolRange'] = pd.cut(
                 - **Précision ({results['precision']:.2%})**: Sur les patients prédits malades, {results['precision']:.1%} le sont vraiment
                 - **Rappel ({results['recall']:.2%})**: Sur les vrais malades, le modèle en détecte {results['recall']:.1%}
                 - **F1-Score ({results['f1_score']:.4f})**: Compromis entre précision et rappel
-                
-                Le modèle catégoriel utilise les probabilités conditionnelles pour chaque valeur des features catégorielles.
                 """)
 
 # ============================================================================
@@ -1899,17 +1896,6 @@ X_test_scaled = scaler.transform(X_test)
             
             plt.tight_layout()
             st.pyplot(fig)
-            
-            st.info("""
-            📊 **Pourquoi normaliser?**
-            
-            - **Échelles différentes**: Les features ont des échelles très différentes (age: 20-80, chol: 100-500)
-            - **Importance égale**: La normalisation donne un poids égal à chaque feature
-            - **Convergence**: Améliore la convergence de certains algorithmes
-            - **StandardScaler**: Moyenne = 0, Écart-type = 1
-            
-            ⚠️ **Important**: On fait `fit_transform` sur le train, `transform` uniquement sur le test!
-            """)
         
         elif sub_section == "D.2 - Decision Tree: Entraînement":
             st.subheader("Question D.2: Arbre de décision avec toutes les features")

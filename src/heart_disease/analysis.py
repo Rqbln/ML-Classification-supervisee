@@ -221,14 +221,7 @@ def analyze_disease_by_age_group(df, target='target'):
     commentary = """
     **Analyse du taux de maladie par groupe d'âge:**
     
-    L'âge est un facteur de risque majeur pour les maladies cardiovasculaires.
-    
-    On s'attend généralement à:
-    - Taux plus faible chez les jeunes (< 40 ans)
-    - Taux modéré dans la tranche 40-55 ans
-    - Taux plus élevé chez les seniors (> 55 ans)
-    
-    Le vieillissement entraîne une détérioration progressive du système cardiovasculaire.
+    Les données montrent les taux de maladie observés dans chaque groupe d'âge.
     """
     
     return result, commentary
@@ -265,15 +258,7 @@ def analyze_disease_by_sex_and_age(df, target='target', sex_col='sex'):
     commentary = """
     **Analyse croisée Sexe × Âge:**
     
-    Cette analyse permet d'identifier:
-    - Les groupes les plus à risque
-    - Les interactions entre sexe et âge
-    - Les profils de patients nécessitant une surveillance accrue
-    
-    Typiquement, on observe que:
-    - Les hommes âgés ont souvent le risque le plus élevé
-    - Les femmes jeunes ont généralement le risque le plus faible
-    - La ménopause augmente le risque chez les femmes
+    Cette analyse permet d'identifier les groupes les plus à risque et les interactions entre sexe et âge.
     """
     
     return result, commentary
